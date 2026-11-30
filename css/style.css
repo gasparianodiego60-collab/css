@@ -1,0 +1,102 @@
+/*  *//* 
+
+   Sintaxis de CSS
+
+   Consta de 3 elementos:
+
+    selector {
+     propiedad: valor;
+     ...
+    }
+
+    Selector 👉elemento al que le vamos a aplicar estilos
+    Propiedad 👉es la caracteristica que se define de este elemento
+    Valor 👉es el valor que se aplica a la propiedad 
+
+    IMPORTANTE: el conjunto de estos tres elementos se conoce como Regla de CSS
+
+*/
+
+body {
+    background-color: rgb(1, 26, 253);
+    color:violet;
+}
+/*  1. basicos selctor universal selecciona todos los elmentos del html se utiliza un *, se usa para hacer un reset 
+
+selctor de elemnto selecciona un tipo de elemento de html. simplemente tu nombre */
+
+*{
+    /* border: 2px solid red  */
+    }
+
+h1{
+    /* color: gold; */
+}
+
+li{
+    color: lightblue;
+}
+
+/* 
+2, selctores de clase y id 
+selccionan los elemntos de html qu tienen definida una clase o un id atributo 
+
+clase se usa la notacion de punto : .nombre-clase
+id se usa la anotacion numeral : #nombreid
+*/
+
+.tacos-de-canasta {
+    background-color: darkmagenta;
+}
+
+#tacos {
+    color: #1ce095;
+    font-size: 48px;
+}
+
+.frase{
+    color: blue;
+    font-family: monospace;
+}
+
+#taco{
+    background-color: rgb(115, 199, 31);
+}
+/* 
+selctores combinados 
+ decendientes. seleccionan elementos dentro de otros elementos
+ selctor selctor interno {...}
+  */
+  section h2 {
+    color: orangered;
+  }
+
+  body .galeria {
+    background-color: darkred;
+  }
+
+  .galeria .mounstros {
+    background-color: rgb(98, 1, 255);
+  }
+
+  /* 
+  hijos directos selecciona los elementos que son hijos directos de un elemento padre 
+  selctor selector hijo {}
+   */
+
+   .mounstros>li{
+    border: 1px dashed black;
+    text-align: center;
+   }
+/*  elemento adyacente selecciona el primer elemento inmediato despues de otro elemento .es decir otro elemento */
+
+.primero + li{
+    font-size: 2rem;
+    color: black;
+}
+/* hermnos generales .selecciona hermanos elementos */
+
+.primero + li{
+    font-family:initial;
+    text-decoration: ;
+}
